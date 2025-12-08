@@ -94,7 +94,7 @@ end
 group :test do
   # System testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara", "~> 3.0"
-  gem "selenium-webdriver", "~> 4.38"
+  gem "selenium-webdriver", "~> 4.39"
 
   # Test factories [https://github.com/thoughtbot/factory_bot_rails]
   gem "factory_bot_rails", "~> 6.4"
