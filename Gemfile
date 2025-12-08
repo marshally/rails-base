@@ -100,7 +100,7 @@ group :test do
   gem "factory_bot_rails", "~> 6.4"
 
   # Fake data generation [https://github.com/faker-ruby/faker]
-  gem "faker", "~> 3.0"
+  gem "faker", "~> 3.5"
 
   # Simple one-liner tests for common Rails functionality [https://github.com/thoughtbot/shoulda-matchers]
   gem "shoulda-matchers", "~> 7.0"
